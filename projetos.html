@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sobre Mim | Vitor Chimello</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+<header>
+
+    <button id="btnMenu" class="botao-menu">
+        ☰
+    </button>
+
+    <h1>Vitor Chimello</h1>
+
+    <nav id="menu" style="display: none;">
+        <a href="index.html">Início</a>
+        <a href="sobreMim.html">Sobre Mim</a>
+        <a href="projetos.html">Projetos</a>
+
+        <br><br>
+
+        <button id="tema" class="botao">
+            🌙 Modo Escuro
+        </button>
+    </nav>
+
+</header>
+
+    <main>
+
+        <section>
+
+            <h2>O que é uma Árvore Binária?</h2>
+
+            <p>
+                Uma árvore binária é uma estrutura de dados que organiza as
+                informações de forma hierárquica, semelhante a uma árvore
+                genealógica invertida. Ela é bastante utilizada em sistemas
+                que necessitam de buscas rápidas, ordenação de dados e
+                organização eficiente das informações.
+            </p>
+
+            <p>
+                A implementação apresentada neste projeto representa a unidade
+                básica dessa estrutura: o <strong>Elemento</strong>, também
+                conhecido como <strong>Nó</strong>.
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>O que é um Elemento (Nó)?</h2>
+
+            <p>
+                Podemos imaginar cada elemento da árvore como uma pequena caixa
+                capaz de armazenar três informações principais.
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Valor:</strong>
+                    É o dado que desejamos guardar na árvore, podendo ser um
+                    número, texto ou qualquer outro objeto.
+                </li>
+
+                <br>
+
+                <li>
+                    <strong>Esquerda:</strong>
+                    Representa uma ligação para outro elemento que geralmente
+                    possui um valor menor ou foi inserido anteriormente.
+                </li>
+
+                <br>
+
+                <li>
+                    <strong>Direita:</strong>
+                    Representa uma ligação para outro elemento que normalmente
+                    possui um valor maior ou foi inserido posteriormente.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>Entendendo o Código</h2>
+
+            <h3>Classe Genérica</h3>
+
+            <p>
+
+                A declaração
+
+                <strong>public class Elemento&lt;TIPO&gt;</strong>
+
+                indica que a estrutura é genérica.
+
+                Isso permite armazenar diferentes tipos de dados, como
+                números inteiros, palavras ou até objetos personalizados.
+
+            </p>
+
+
+
+            <h3>Construtor</h3>
+
+            <p>
+
+                O construtor é responsável por criar um novo elemento.
+
+                Ao criar um nó, definimos apenas seu valor inicial.
+
+                Os atributos esquerda e direita começam vazios
+                (<strong>null</strong>), pois o elemento ainda não está
+                conectado a nenhum outro nó.
+
+            </p>
+
+
+
+            <h3>Getters e Setters</h3>
+
+            <p>
+
+                Os métodos Getters e Setters são utilizados para acessar
+                ou modificar os valores armazenados no elemento de maneira
+                organizada e segura.
+
+            </p>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>Imagem do Projeto</h2>
+
+            <img src="ArvoreBinaria.png"
+                 alt="Código da implementação do elemento da árvore binária">
+
+            <p>
+                Figura  – Implementação da classe Elemento utilizada na
+                construção da árvore binária.
+            </p>
+
+        </section>
+
+
+
+        <section>
+
+            <h2>Conhecimentos Desenvolvidos</h2>
+
+            <ul>
+
+                <li>Estruturas de Dados;</li>
+
+                <li>Programação Orientada a Objetos;</li>
+
+                <li>Generics em Java;</li>
+
+                <li>Referências entre objetos;</li>
+
+                <li>Organização hierárquica de informações.</li>
+
+            </ul>
+
+        </section>
+
+
+
+    </main>
+
+
+    <footer>
+
+    <div class="redes">
+
+       <a href="https://github.com/vitorchimello-tech"
+           target="_blank">
+           GitHub
+        </a>
+
+        <a href="https://linkedin.com/in/seuusuario"
+           target="_blank">
+           LinkedIn
+        </a>
+
+       <button onclick="window.open('https://mail.google.com/mail/?view=cm&fs=1&to=vitor77chimello@edu.unifil.br')">
+      Entre em Contato
+   </button>
+
+    </div>
+
+    <br>
+
+    <p id="contador"></p>
+
+    <p>
+        © 2026 - Vitor Chimello
+    </p>
+
+</footer>
+
+<button id="topo" class="botao">
+    ↑ Topo
+</button>
+
+<script src="script.js"></script>
+</body>
+
+</html>
+
